@@ -1,7 +1,21 @@
 # Release notes CVGG
+# Release 1.44 (IMG3.1) en 2.00 (IMG4.0)
+**Proefomgeving:** -
+**Proefomgeving 2.01:** 2 december 2026
+Het detailscherm van richtlijn omgevingslawaai is aangepast om het aanleverproces duidelijker en gebruiksvriendelijker te maken. De belangrijkste wijzigingen:
+- Weergave: Het jaartal wordt bovenaan toegevoegd en de bestandstypen DF4_8 en DF7_10 zijn vervangen door respectievelijk ‘Geluidbelastingkaart’ en ‘Actieplan geluid’.
+- Kwaliteit: Er is een nieuw blok toegevoegd waarin wordt aangegeven of een bestand fouten of waarschuwingen bevat.
+- Status levering: Het blok is compacter gemaakt. De URL wordt duidelijker weergegeven en kan via een aparte knop worden bewerkt.
+- Informatieve melding: Er verschijnt een herinnering dat wijzigingen na het definitief maken niet meer mogelijk zijn.
+- Validatie: De teksten rondom de kennisgevingslink en de bijbehorende foutmelding zijn verduidelijkt.
+- Definitief maken: Na afronding verdwijnt de knop ‘Maak definitief’ en verschijnt een bevestigingsmelding.
+- Aanlevergegevens: Informatie over de definitieve status, degene die de aanlevering heeft afgerond en de aanleverdatum wordt voortaan altijd getoond. 
+
+Bugfix:
+- opmaak van foutmeldingen: icoontjes kwam boven op de tekst te staan. Dit zorgde ervoor dat delen niet leesbaar waren. Dit is verholpen
 
 # Release 1.43 (IMG3.1) en 2.00 (IMG4.0)
-- **Productieomgeving 1.43:** 
+- **Productieomgeving 1.43:** 18 november 2026 
 - **Proefomgeving 2.0:** 16 november 2026
 
 In deze release is IMGeluid 4.0 geïmplementeerd, zijn nieuwe validatieregels voor de richtlijn omgevingslawaai toegevoegd, en zijn enkele bugs opgelost. 
