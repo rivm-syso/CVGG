@@ -1,5 +1,5 @@
 # Release notes CVGG
-# Release 1.44 (IMG3.1) en 2.00 (IMG4.0)
+# Release 1.44 (IMG3.1) en 2.01 (IMG4.0)
 **Productieomgeving 1.44:** 3 december 2026
 
 **Proefomgeving 2.01:** 2 december 2026
