@@ -13,7 +13,7 @@ Het detailscherm van richtlijn omgevingslawaai is aangepast om het aanleverproce
 - Definitief maken: Na afronding verdwijnt de knop ‘Maak definitief’ en verschijnt een bevestigingsmelding.
 - Aanlevergegevens: Informatie over de definitieve status, degene die de aanlevering heeft afgerond en de aanleverdatum wordt voortaan altijd getoond.
 
-Het overzichtscherm van de richtlijn omgevingslwaai is aangepast: 
+Het overzichtscherm van de richtlijn omgevingslawaai is aangepast: 
 - er verschijnt een herinnering om een aangeleverd bestand 'Definitief' te maken, als dat nog niet gebeurt is. Deze melding blijf terugkomen zolang er bestanden zijn aangeleverd en nog niet definitief gemaakt zijn. 
 
 Bugfix:
