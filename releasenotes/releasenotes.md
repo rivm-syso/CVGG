@@ -1,15 +1,20 @@
 # Release notes CVGG
 # Release 1.44 (IMG3.1) en 2.00 (IMG4.0)
-**Proefomgeving:** -
+**Productieomgeving 1.44:** 3 december 2026
+
 **Proefomgeving 2.01:** 2 december 2026
+
 Het detailscherm van richtlijn omgevingslawaai is aangepast om het aanleverproces duidelijker en gebruiksvriendelijker te maken. De belangrijkste wijzigingen:
 - Weergave: Het jaartal wordt bovenaan toegevoegd en de bestandstypen DF4_8 en DF7_10 zijn vervangen door respectievelijk ‘Geluidbelastingkaart’ en ‘Actieplan geluid’.
-- Kwaliteit: Er is een nieuw blok toegevoegd waarin wordt aangegeven of een bestand fouten of waarschuwingen bevat.
+- Kwaliteit: Er is een nieuw blok toegevoegd waarin wordt aangegeven of een bestand fouten of waarschuwingen bevat. In geval van een waarschuwing zijn de validatiemeldingen te downloaden. 
 - Status levering: Het blok is compacter gemaakt. De URL wordt duidelijker weergegeven en kan via een aparte knop worden bewerkt.
 - Informatieve melding: Er verschijnt een herinnering dat wijzigingen na het definitief maken niet meer mogelijk zijn.
 - Validatie: De teksten rondom de kennisgevingslink en de bijbehorende foutmelding zijn verduidelijkt.
 - Definitief maken: Na afronding verdwijnt de knop ‘Maak definitief’ en verschijnt een bevestigingsmelding.
-- Aanlevergegevens: Informatie over de definitieve status, degene die de aanlevering heeft afgerond en de aanleverdatum wordt voortaan altijd getoond. 
+- Aanlevergegevens: Informatie over de definitieve status, degene die de aanlevering heeft afgerond en de aanleverdatum wordt voortaan altijd getoond.
+
+Het overzichtscherm van de richtlijn omgevingslwaai is aangepast: 
+- er verschijnt een herinnering om een aangeleverd bestand 'Definitief' te maken, als dat nog niet gebeurt is. Deze melding blijf terugkomen zolang er bestanden zijn aangeleverd en nog niet definitief gemaakt zijn. 
 
 Bugfix:
 - opmaak van foutmeldingen: icoontjes kwam boven op de tekst te staan. Dit zorgde ervoor dat delen niet leesbaar waren. Dit is verholpen
