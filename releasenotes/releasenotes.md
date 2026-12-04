@@ -1,8 +1,7 @@
 # Release notes CVGG
 # Release 1.44 (IMG3.1) en 2.01 (IMG4.0)
-**Productieomgeving 1.44:** 3 december 2026
-
-**Proefomgeving 2.01:** 2 december 2026
+- **Productieomgeving 1.44:** 3 december 2026
+- **Proefomgeving 2.01:** 2 december 2026
 
 Het detailscherm van richtlijn omgevingslawaai is aangepast om het aanleverproces duidelijker en gebruiksvriendelijker te maken. De belangrijkste wijzigingen:
 - Weergave: Het jaartal wordt bovenaan toegevoegd en de bestandstypen DF4_8 en DF7_10 zijn vervangen door respectievelijk ‘Geluidbelastingkaart’ en ‘Actieplan geluid’.
